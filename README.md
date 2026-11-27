@@ -1,2 +1,46 @@
 # High-Frequency-Sensor-Telemetry-Anomaly-Analytics
 Analysis of industrial sensor telemetry data to detect anomalies and predict equipment failures using Python.
+# High-Frequency Sensor Telemetry & Anomaly Waveform Analytics
+
+## Project Overview
+This project analyzes simulated industrial sensor telemetry data to identify abnormal machine behavior and explore predictive maintenance techniques.
+
+## Objectives
+- Generate industrial sensor telemetry data.
+- Clean and preprocess sensor readings.
+- Analyze machine vibration, temperature and sound levels.
+- Identify unusual sensor patterns.
+- Explore machine anomaly detection.
+
+## Dataset Details
+- Total Records: 2,000
+- Total Columns: 6
+- Machines: Machine A, Machine B and Machine C
+- Data Type: Simulated sensor telemetry data
+
+## Technologies Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+## Visualizations
+1. Machine Vibration Over Time
+2. Machine Temperature Over Time
+3. Machine Sound Level Over Time
+
+## Project Files
+- `sensor_telemetry_data.csv` – Sensor dataset.
+- `Sensor_Telemetry_Anomaly_Analysis.ipynb` – Python analysis notebook (to be uploaded).
+
+## Current Progress
+- GitHub repository created.
+- Simulated sensor dataset generated.
+- Dataset uploaded to GitHub.
+- Initial data inspection completed.
+- Vibration and temperature graphs generated.
+
+## Note
+This project uses simulated sensor readings for educational and analytical purposes. It does not use live industrial machine data.
