@@ -44,3 +44,9 @@ This project analyzes simulated industrial sensor telemetry data to identify abn
 
 ## Note
 This project uses simulated sensor readings for educational and analytical purposes. It does not use live industrial machine data.
+### Vibration Anomaly Analysis
+- Applied statistical anomaly detection using the 3-standard-deviation rule.
+- Calculated rolling RMS to measure vibration energy.
+- Identified high-energy vibration periods.
+- Visualized possible anomalies and vibration energy patterns.
+- Exported the final analyzed dataset as `final_sensor_analysis.csv`.
