@@ -50,3 +50,11 @@ This project uses simulated sensor readings for educational and analytical purpo
 - Identified high-energy vibration periods.
 - Visualized possible anomalies and vibration energy patterns.
 - Exported the final analyzed dataset as `final_sensor_analysis.csv`.
+
+- ### Wavelet Transform & Matrix Profile Analysis
+- Applied Discrete Wavelet Transform using PyWavelets.
+- Reconstructed the vibration signal.
+- Calculated Matrix Profile using STUMPY.
+- Identified possible unusual vibration patterns (discords).
+- Compared repeated vibration patterns (motifs).
+- Exported Matrix Profile results to CSV.
