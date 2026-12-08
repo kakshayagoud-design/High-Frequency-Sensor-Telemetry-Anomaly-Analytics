@@ -58,3 +58,14 @@ This project uses simulated sensor readings for educational and analytical purpo
 - Identified possible unusual vibration patterns (discords).
 - Compared repeated vibration patterns (motifs).
 - Exported Matrix Profile results to CSV.
+
+- ### Machine Learning & RUL Analysis
+- Extracted statistical features from vibration signals.
+- Applied Isolation Forest for anomaly detection.
+- Visualized normal and abnormal vibration patterns.
+- Created a simulated Remaining Useful Life (RUL) dataset.
+- Trained a Random Forest Regression model.
+- Evaluated predictions using MAE and R² score.
+- Saved RUL prediction results as a CSV file.
+
+**Note:** RUL values are simulated for demonstration and do not represent actual equipment failure predictions.
