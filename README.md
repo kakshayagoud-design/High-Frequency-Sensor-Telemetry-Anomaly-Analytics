@@ -69,3 +69,12 @@ This project uses simulated sensor readings for educational and analytical purpo
 - Saved RUL prediction results as a CSV file.
 
 **Note:** RUL values are simulated for demonstration and do not represent actual equipment failure predictions.
+
+### Automated Maintenance Alert System
+- Calculated vibration RMS thresholds.
+- Generated automated maintenance warnings.
+- Identified high-energy vibration periods.
+- Visualized normal and warning conditions.
+- Exported maintenance alert results to CSV.
+
+**Note:** Alerts are generated using simulated sensor data and statistical thresholds.
