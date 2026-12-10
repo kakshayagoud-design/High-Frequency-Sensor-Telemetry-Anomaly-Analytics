@@ -1,0 +1,7 @@
+Metric,Value
+Total Sensor Windows,50.0
+Normal Windows,45.0
+Anomaly Windows,5.0
+Maintenance Warnings,5.0
+Average Vibration RMS,0.6824
+RMS Threshold,1.0501
