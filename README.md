@@ -88,3 +88,27 @@ This project uses simulated sensor readings for educational and analytical purpo
 - Saved the results in `sensor_spike_detection_results.csv`.
 
 **Note:** This is an offline simulation using synthetic sensor data, not a live industrial load test.
+
+## Project Conclusion
+
+This project demonstrates sensor telemetry analysis and predictive maintenance using simulated industrial vibration data.
+
+### Key Outcomes
+- Generated and analyzed high-frequency sensor signals.
+- Applied FFT and Wavelet transforms for signal analysis.
+- Used Matrix Profile to identify waveform patterns and unusual segments.
+- Applied Isolation Forest for anomaly detection.
+- Built a simulated Remaining Useful Life (RUL) model.
+- Created threshold-based maintenance alerts.
+- Developed a Power BI predictive maintenance dashboard.
+- Generated automated maintenance reports.
+- Tested anomaly detection using simulated sensor spikes.
+
+### Tools and Technologies
+Python, Google Colab, Pandas, NumPy, Matplotlib, Scikit-learn, PyWavelets, STUMPY, and Power BI.
+
+### Project Limitations
+The dataset is simulated. RUL values are artificial demonstration targets. The dashboard uses Power BI rather than Grafana, and Kafka streaming was not implemented in this prototype.
+
+### Future Improvements
+Integrate real sensor data, Kafka-based streaming, Grafana monitoring, and validated RUL models.
