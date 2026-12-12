@@ -78,3 +78,13 @@ This project uses simulated sensor readings for educational and analytical purpo
 - Exported maintenance alert results to CSV.
 
 **Note:** Alerts are generated using simulated sensor data and statistical thresholds.
+
+### Sensor Spike Detection and Load Testing
+
+- Simulated abnormal vibration spikes in sensor telemetry data.
+- Extracted statistical features from the simulated spike data.
+- Applied the trained Isolation Forest model to identify potential anomalies.
+- Visualized normal and anomalous sensor windows.
+- Saved the results in `sensor_spike_detection_results.csv`.
+
+**Note:** This is an offline simulation using synthetic sensor data, not a live industrial load test.
